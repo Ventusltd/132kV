@@ -104,3 +104,7 @@
 1795184462	ukpn-grid-and-primary-sites-fault-level-data	3626	2026-11-20T08:10:06	records +0
 1795793699	ukpn-grid-and-primary-sites-epr-data	3268	2026-11-27T08:00:47	records +0
 1795793699	ukpn-grid-and-primary-sites-fault-level-data	3699	2026-11-27T08:10:24	records +73
+1796170839	ukpn-132kv-circuit-operational-data-monthly	23054	2026-12-01T23:02:28	records +2309
+1796170839	ukpn-33kv-circuit-operational-data-monthly	80276	2026-12-01T22:02:03	records +20200
+1796170839	ukpn-grid-transformer-operational-data-monthly	14993	2026-12-01T23:02:26	records +1493
+1796170839	ukpn-primary-transformer-power-flow-historic-monthly	69419	2026-12-01T23:03:22	records +2954

@@ -1,22 +1,17 @@
 # dataset	title	licence	records	modified
-ukpn-132kv-circuit-operational-data-monthly	132kV Circuit Operational Data Monthly	CC BY 4.0	20745	2026-10-19T10:07:12
+ukpn-132kv-circuit-operational-data-monthly	132kV Circuit Operational Data Monthly	CC BY 4.0	23054	2026-12-01T23:02:28
 ukpn-132kv-overhead-lines	UK Power Networks Licence Area 132kV Overhead Lines	CC BY 4.0	685	2026-09-22T10:40:29
 ukpn-132kv-poles-towers	UK Power Networks Licence Area 132kV Poles and Towers	CC BY 4.0	7313	2026-09-22T10:51:23
-ukpn-33kv-circuit-operational-data-monthly	33kV Circuit Operational Data Monthly	CC BY 4.0	60076	2026-10-22T21:01:21
+ukpn-33kv-circuit-operational-data-monthly	33kV Circuit Operational Data Monthly	CC BY 4.0	80276	2026-12-01T22:02:03
 ukpn-33kv-overhead-lines	UK Power Networks Licence Area 33kV Overhead Lines	CC BY 4.0	6081	2026-09-22T10:41:01
 ukpn-33kv-poles-towers	UK Power Networks Licence Area 33kV Poles and Towers	CC BY 4.0	53421	2026-09-22T11:09:45
 ukpn-66kv-overhead-lines-shapefile	UK Power Networks Licence Area 66kV Overhead Lines	CC BY 4.0	4	2026-09-22T10:40:32
 ukpn-grid-and-primary-sites-epr-data	Earth Potential Rise (EPR) Data for Grid and Primary Sites	CC BY 4.0	3268	2026-11-27T08:00:47
 ukpn-grid-and-primary-sites-fault-level-data	Earthing Fault Level Data for Grid and Primary Sites	CC BY 4.0	3699	2026-11-27T08:10:24
 ukpn-grid-transformer-operational-data-half-hourly	Grid Transformer Power Flow Historic Half Hourly	CC BY 4.0	14172522	2026-10-17T23:09:02
-ukpn-grid-transformer-operational-data-monthly	Grid Transformer Power Flow Historic Monthly	CC BY 4.0	13500	2026-10-17T22:01:14
+ukpn-grid-transformer-operational-data-monthly	Grid Transformer Power Flow Historic Monthly	CC BY 4.0	14993	2026-12-01T23:02:26
 ukpn-hv-overhead-lines-shapefile	UK Power Networks Licence Area HV Overhead Lines	CC BY 4.0	103421	2026-09-22T10:48:34
-ukpn-licence-area-132kv-underground-cables	UK Power Networks Licence Area 132kV Underground Cables	UK Power Networks Shared Data Licence - Connections	2437	2026-03-31T13:11:01
-ukpn-licence-area-33kv-underground-cables	UK Power Networks Licence Area 33kV Underground Cables	UK Power Networks Shared Data Licence - Connections	19402	2026-03-31T13:10:23
-ukpn-licence-area-66kv-underground-cables	UK Power Networks Licence Area 66kV Underground Cables	UK Power Networks Shared Data Licence - Connections	0	2025-03-31T14:55:45
-ukpn-licence-area-hv-underground-cables	UK Power Networks Licence Area HV Underground Cables	UK Power Networks Shared Data Licence - Connections	433751	2026-04-24T08:19:17
-ukpn-licence-area-lv-underground-cables	UK Power Networks Licence Area LV Underground Cables	UK Power Networks Shared Data Licence - Connections	2015774	2026-03-30T13:59:42
 ukpn-lv-overhead-lines-shapefile	UK Power Networks Licence Area LV Overhead Lines	CC BY 4.0	215301	2026-09-22T10:43:44
 ukpn-primary-transformer-power-flow-historic-half-hourly-epn	Primary Transformer Power Flow Historic Half Hourly - Eastern Power Networks	CC BY 4.0	41915807	2026-11-12T13:05:57
 ukpn-primary-transformer-power-flow-historic-half-hourly-spn	Primary Transformer Power Flow Historic Half Hourly - South Eastern Power Networks	CC BY 4.0	31576289	2026-10-19T16:03:22
-ukpn-primary-transformer-power-flow-historic-monthly	Primary Transformer Power Flow Historic Monthly	CC BY 4.0	66465	2026-10-17T22:01:53
+ukpn-primary-transformer-power-flow-historic-monthly	Primary Transformer Power Flow Historic Monthly	CC BY 4.0	69419	2026-12-01T23:03:22
