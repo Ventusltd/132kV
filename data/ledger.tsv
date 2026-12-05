@@ -109,3 +109,6 @@
 1796170839	ukpn-grid-transformer-operational-data-monthly	14993	2026-12-01T23:02:26	records +1493
 1796170839	ukpn-primary-transformer-power-flow-historic-monthly	69419	2026-12-01T23:03:22	records +2954
 1796276103	ukpn-grid-transformer-operational-data-half-hourly	16502376	2026-12-02T00:23:25	records +2329854
+1796481713	ukpn-132kv-circuit-operational-data-half-hourly	26617294	2026-12-04T11:22:16	records +834296
+1796481713	ukpn-grid-and-primary-sites-epr-data	3270	2026-12-04T08:00:25	records +2
+1796481713	ukpn-grid-and-primary-sites-fault-level-data	3699	2026-12-04T08:10:28	records +0
